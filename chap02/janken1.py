@@ -7,13 +7,14 @@ draw = 0
 while True:
     print(f"勝ち：{win} 負け：{lose} あいこ：{draw}")
     while True:
-        player = input("r(グー)、p(パー)、s(チョキ)、q(終了)：")
+        player = input("r(グー)、p(パー)、s(チョキ)、q(終了)を入力してください：")
         if player == "q":
             break
         elif player == "r" or player == "p" or player == "s":
             break
         else:
-            print("r、p、s、qのいずれかを入力してください")
+            print("正しく入力してください")
+
     if player == "q":
         break
     print(f"あなたの手：{player}")
